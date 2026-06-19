@@ -1,0 +1,10 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1781879605
+codex_prompt_01_scaffold.md::TextFile::-1::1781879100::0::1::::<><><>0<>0<><>::
+MEMORY.md::TextFile::-1::1781879436::0::1::::<><><>0<>0<><>::
+::res://scenes/::1781879100
+Main.tscn::PackedScene::-1::1781879100::0::1::::<><><>0<>0<><>::res://scripts/Main.gd
+::res://scripts/::1781879100
+GridView.gd::GDScript::5834255218107746349::1781879250::0::1::::GridView<>Node3D<><>0<>0<><>::
+Main.gd::GDScript::1289075709066161496::1781879250::0::1::::<>Node3D<><>0<>0<><>::
+Simulation.gd::GDScript::8293424167505161105::1781879100::0::1::::Simulation<>RefCounted<><>0<>0<><>::
